@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kushh Kothari | Financial & Quantitative Analytics</title>
-    <meta name="description" content="Portfolio and Resume of Kushh Kothari - B.Com Banking & Financial Analytics Student specializing in Startup Evaluation, Financial Modeling, ANOVA Risk Analysis, and Stock Forecasting.">
+    <title>Kushh Kothari | Banking & Financial Analytics</title>
+    <meta name="description" content="Portfolio and CV of Kushh Kothari — Final-year B.Com Banking & Financial Analytics student (CGPA 9.00/10) at FinX Institute (HBSU), Mumbai. Specializing in Financial Analysis, Equity Research, Startup Evaluation, ANOVA Risk Analysis, and Stock Forecasting.">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
+    <!-- Font Awesome Icons (Free 6.4) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Chart.js CDN -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -20,221 +20,319 @@
     <header class="navbar no-print">
         <div class="nav-container">
             <div class="nav-brand">
-                <span class="brand-name editable" id="nav-brand-name">Kushh Kothari</span>
-                <span class="brand-tag">FinTech & Analytics</span>
+                <span class="brand-name" id="nav-brand-name">Kushh Kothari</span>
+                <span class="brand-tag">Financial Analytics</span>
             </div>
-            
+
             <div class="nav-controls">
                 <div class="view-switch-container">
                     <button id="view-interactive-btn" class="view-btn active" onclick="switchView('interactive')">
-                        <i class="fa-solid fa-sparkles"></i> Interactive Showcase
+                        <i class="fa-solid fa-chart-pie"></i> Showcase
                     </button>
                     <button id="view-cv-btn" class="view-btn" onclick="switchView('cv')">
-                        <i class="fa-solid fa-file-contract"></i> Executive CV Mode
+                        <i class="fa-solid fa-file-lines"></i> Executive CV
                     </button>
                 </div>
-                
 
-
-                <button id="theme-toggle" class="icon-btn" title="Toggle Dark/Light Mode" onclick="toggleTheme()">
+                <button id="theme-toggle" class="icon-btn" title="Toggle Dark/Light Mode" aria-label="Toggle theme" onclick="toggleTheme()">
                     <i class="fa-solid fa-moon"></i>
                 </button>
-                
-                <button class="btn btn-primary" onclick="window.print()">
-                    <i class="fa-solid fa-download"></i> Download / Print PDF
+
+                <button class="btn btn-primary" onclick="printCV()">
+                    <i class="fa-solid fa-download"></i> <span class="hide-xs">Download CV</span>
                 </button>
             </div>
         </div>
     </header>
-
-
 
     <!-- Main Container -->
     <main class="main-wrapper">
 
         <!-- ================= INTERACTIVE SHOWCASE MODE ================= -->
         <div id="interactive-view" class="view-section active no-print">
-            
+
             <!-- Hero Banner -->
             <section class="hero-section">
                 <div class="hero-content">
-                    <div class="hero-badge editable" id="hero-badge-text">
-                        <span class="pulse-dot"></span> B.Com Banking & Financial Analytics | BSE Institute (GPA: 9.0/10)
+                    <div class="hero-badge" id="hero-badge-text">
+                        <span class="pulse-dot"></span> B.Com Banking &amp; Financial Analytics &middot; FinX Institute / HBSU (CGPA: 9.00/10)
                     </div>
-                    <h1 class="hero-title editable" id="hero-title-text">
-                        Bridging <span class="gradient-text">Financial Analytics</span>, Risk Modeling & Technology
+                    <h1 class="hero-title" id="hero-title-text">
+                        Turning Data Into <span class="gradient-text">Investment Insight</span>, Risk Clarity &amp; Financial Models
                     </h1>
-                    <p class="hero-description editable" id="hero-desc-text">
-                        Finance-focused undergraduate with hands-on experience evaluating <strong>300+ startups</strong>, conducting <strong>10-year ANOVA portfolio risk studies</strong>, and building Python & Streamlit quantitative financial forecasting tools. Seeking a Master's in Finance to drive analytical impact in FinTech & Investment Risk.
+                    <p class="hero-description" id="hero-desc-text">
+                        Final-year B.Com student in <strong>Banking &amp; Financial Analytics</strong> with hands-on experience screening <strong>300+ early-stage startups</strong>, running <strong>10-year ANOVA portfolio risk studies</strong>, and building Python, Excel, and Tableau analytics tools. Targeting internships in <strong>Financial Analysis, Equity Research, and Investment/VC</strong>.
                     </p>
 
                     <!-- Key Metric Counter Badges -->
                     <div class="metrics-grid">
                         <div class="metric-card">
-                            <div class="metric-value editable" id="metric-gpa">9.0<span class="metric-sub">/10</span></div>
-                            <div class="metric-label editable" id="metric-gpa-label">Semester 4 GPA (BSE Institute)</div>
+                            <div class="metric-value">9.00<span class="metric-sub">/10</span></div>
+                            <div class="metric-label">CGPA (Through Sem IV)</div>
                         </div>
                         <div class="metric-card">
-                            <div class="metric-value editable" id="metric-startups">300+</div>
-                            <div class="metric-label editable" id="metric-startups-label">Startups Analyzed</div>
+                            <div class="metric-value">300+</div>
+                            <div class="metric-label">Startups Screened (RIIDL)</div>
                         </div>
                         <div class="metric-card">
-                            <div class="metric-value editable" id="metric-anova">30</div>
-                            <div class="metric-label editable" id="metric-anova-label">Asset Classes Analyzed (10-Yr ANOVA)</div>
+                            <div class="metric-value">30</div>
+                            <div class="metric-label">Asset Classes (10-Yr ANOVA)</div>
                         </div>
                         <div class="metric-card">
-                            <div class="metric-value editable" id="metric-awards">14</div>
-                            <div class="metric-label editable" id="metric-awards-label">Extracurricular Awards</div>
+                            <div class="metric-value">5,600</div>
+                            <div class="metric-label">Beneficiaries Served (Leo Club)</div>
                         </div>
                     </div>
 
-                    <!-- Hero Contact Buttons -->
+                    <!-- Hero Contact & Quick-Jump Buttons -->
                     <div class="hero-actions">
-                        <a href="https://www.linkedin.com/in/kushh-kothari" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin">
-                            <i class="fa-brands fa-linkedin"></i> Connect on LinkedIn
+                        <button type="button" class="btn btn-primary" onclick="jumpToForecaster()">
+                            <i class="fa-solid fa-chart-line"></i> Try Stock Forecaster
+                        </button>
+                        <a href="#fundraiser-section" class="btn btn-heart">
+                            <i class="fa-solid fa-hand-holding-heart"></i> Give.do Fundraiser
+                        </a>
+                        <a href="https://www.linkedin.com/in/kushh-kothari-15a975244/" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin">
+                            <i class="fa-brands fa-linkedin"></i> LinkedIn
                         </a>
                         <a href="mailto:k4kushh12@gmail.com" class="btn btn-secondary">
-                            <i class="fa-solid fa-envelope"></i> Send Email
-                        </a>
-                        <a href="https://give.do/fundraisers/kushh-kothari" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                            <i class="fa-solid fa-hand-holding-heart"></i> Give.do Fundraiser
+                            <i class="fa-solid fa-envelope"></i> Email Me
                         </a>
                     </div>
                 </div>
             </section>
 
+            <!-- Dedicated Visible Give.do Fundraiser Spotlight Section -->
+            <section id="fundraiser-section" class="fundraiser-spotlight">
+                <div class="fundraiser-content">
+                    <div class="fundraiser-eyebrow">
+                        <i class="fa-solid fa-heart"></i> Give.do Fundraiser &middot; Community Impact
+                    </div>
+                    <h2 class="fundraiser-title">Support Our Community Fundraiser</h2>
+                    <p class="fundraiser-desc">
+                        Even a small contribution helps expand grassroots medical camps, blood donation drives, and food distribution initiatives. As OSW Chairperson at <strong>Leo Club of Govandi Glory</strong>, our team has already led <strong>50+ activities</strong>, raised <strong>&#8377;30,000</strong>, and served <strong>5,600 beneficiaries</strong>.
+                    </p>
+                </div>
+                <div class="fundraiser-actions">
+                    <a href="https://give.do/fundraisers/kushh-kothari" target="_blank" rel="noopener noreferrer" class="btn btn-heart btn-lg">
+                        <i class="fa-solid fa-hand-holding-heart"></i> Donate on Give.do <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+                    </a>
+                    <span class="fundraiser-note">Opens securely on Give.do</span>
+                </div>
+            </section>
+
             <!-- Navigation Tabs -->
-            <div class="tab-nav">
-                <button class="tab-link active" onclick="openTab('summary-tab')"><i class="fa-solid fa-user-check"></i> Profile</button>
-                <button class="tab-link" onclick="openTab('internship-tab')"><i class="fa-solid fa-user-graduate"></i> Internship</button>
-                <button class="tab-link" onclick="openTab('projects-tab')"><i class="fa-solid fa-chart-line"></i> Analytics Projects</button>
-                <button class="tab-link" onclick="openTab('skills-tab')"><i class="fa-solid fa-laptop-code"></i> Skills & Tools</button>
-                <button class="tab-link" onclick="openTab('achievements-tab')"><i class="fa-solid fa-trophy"></i> Leadership & Awards</button>
-            </div>
+            <nav class="tab-nav" aria-label="Portfolio sections">
+                <button class="tab-link active" data-tab="summary-tab" onclick="openTab('summary-tab', this)"><i class="fa-solid fa-user-check"></i> Profile</button>
+                <button class="tab-link" data-tab="internship-tab" onclick="openTab('internship-tab', this)"><i class="fa-solid fa-briefcase"></i> Experience</button>
+                <button class="tab-link" data-tab="projects-tab" onclick="openTab('projects-tab', this)"><i class="fa-solid fa-chart-line"></i> Projects &amp; Live Demos</button>
+                <button class="tab-link" data-tab="skills-tab" onclick="openTab('skills-tab', this)"><i class="fa-solid fa-laptop-code"></i> Skills &amp; Certs</button>
+                <button class="tab-link" data-tab="achievements-tab" onclick="openTab('achievements-tab', this)"><i class="fa-solid fa-trophy"></i> Leadership &amp; Awards</button>
+            </nav>
 
             <!-- TAB 1: PROFILE SUMMARY -->
             <div id="summary-tab" class="tab-content active">
                 <div class="card grid-2">
-                    <div class="card-body">
-                        <h2 class="section-heading"><i class="fa-solid fa-bullseye gradient-icon"></i> Professional Executive Summary</h2>
-                        <p class="text-body editable" id="profile-summary-p1">
-                            Finance-focused B.Com undergraduate specializing in <strong>Banking and Financial Analytics at BSE Institute</strong> (GPA 9.0/10 in Sem 4). Proven track record of applying quantitative rigor to business strategy, startup valuation, and risk analysis.
+                    <div class="card-body-clean">
+                        <h2 class="section-heading"><i class="fa-solid fa-bullseye gradient-icon"></i> Executive Summary</h2>
+                        <p class="text-body">
+                            Final-year B.Com student in <strong>Banking &amp; Financial Analytics at FinX Institute</strong> (formerly BSE Institute, affiliated with Homi Bhabha State University), holding a <strong>CGPA of 9.00/10</strong> through Semester IV.
                         </p>
-                        <p class="text-body editable" id="profile-summary-p2">
-                            During my venture capital internship at <strong>riidl Somaiya School</strong>, I systematically analyzed over <strong>300+ early-stage startups</strong> across unit economics, burn rate, valuation, and market positioning. My academic research encompasses 10-year ANOVA statistical performance evaluation across 30 distinct risk-profiled asset classes, as well as live quantitative web apps for stock price forecasting built with Python and Streamlit.
+                        <p class="text-body">
+                            With hands-on experience in startup investment screening, unit-economics evaluation, financial modelling, and statistical research, I screened <strong>300+ early-stage startups</strong> at <strong>RIIDL – Somaiya Vidyavihar</strong> and built quantitative tools spanning Advanced Excel, Python/Streamlit, and Tableau.
                         </p>
+                        <p class="text-body">
+                            Currently targeting internships in <strong>Financial Analysis, Equity Research, and Investment / Venture Capital</strong>.
+                        </p>
+                        <div class="quick-links-row mt-4">
+                            <button type="button" class="btn btn-outline btn-sm" onclick="jumpToForecaster()">
+                                <i class="fa-solid fa-chart-line"></i> Explore Forecaster Demo
+                            </button>
+                            <button type="button" class="btn btn-outline btn-sm" onclick="switchView('cv')">
+                                <i class="fa-solid fa-file-lines"></i> View Printable CV
+                            </button>
+                        </div>
                     </div>
-                    <div class="card-body info-highlight-box">
-                        <h3 class="sub-heading"><i class="fa-solid fa-graduation-cap"></i> Academic Highlights</h3>
+                    <div class="info-highlight-box">
+                        <h3 class="sub-heading"><i class="fa-solid fa-graduation-cap gradient-icon"></i> Education</h3>
                         <div class="edu-card">
-                            <div class="edu-title editable" id="edu-degree">B.Com in Banking and Financial Analytics</div>
-                            <div class="edu-institution editable" id="edu-school">BSE Institute Ltd, Mumbai, India</div>
-                            <div class="edu-meta"><span class="badge badge-accent editable" id="edu-years">2024 – 2027</span> <span class="badge badge-gold editable" id="edu-gpa">GPA: 9.0 / 10 (Sem 4)</span></div>
-                            <p class="edu-desc editable" id="edu-courses">Coursework: Financial Analytics, Risk Management, Quantitative Methods, Corporate Finance, Securities Markets, Time Series Analysis.</p>
+                            <div class="edu-title">B.Com in Banking &amp; Financial Analytics</div>
+                            <div class="edu-institution">FinX Institute (formerly BSE Institute) &middot; Affiliated with Homi Bhabha State University (HBSU)</div>
+                            <div class="edu-meta">
+                                <span class="badge badge-accent">July 2024 – March 2027</span>
+                                <span class="badge badge-gold">CGPA: 9.00 / 10 (Sem IV)</span>
+                            </div>
+                            <p class="edu-desc"><strong>Mumbai, India</strong> &middot; Focus on financial statement analysis, valuation, statistical research, and analytics.</p>
                         </div>
 
-                        <h3 class="sub-heading mt-4"><i class="fa-solid fa-earth-americas"></i> Languages Spoken</h3>
-                        <div class="language-tags editable" id="languages-list">
-                            <span class="tag">English (Fluent)</span>
-                            <span class="tag">Hindi (Fluent)</span>
-                            <span class="tag">Gujarati (Fluent)</span>
-                            <span class="tag">Marwadi (Fluent)</span>
-                            <span class="tag">German (CEFR Level)</span>
+                        <h3 class="sub-heading mt-4"><i class="fa-solid fa-certificate gradient-icon"></i> Certifications &amp; Training</h3>
+                        <div class="language-tags">
+                            <span class="tag">Advanced Excel (Udemy)</span>
+                            <span class="tag">Python Programming (Coursera)</span>
+                            <span class="tag">Tableau (College Curriculum)</span>
+                        </div>
+
+                        <h3 class="sub-heading mt-4"><i class="fa-solid fa-earth-americas gradient-icon"></i> Languages</h3>
+                        <div class="language-tags">
+                            <span class="tag">English</span>
+                            <span class="tag">Hindi</span>
+                            <span class="tag">Gujarati</span>
+                            <span class="tag">Marwari</span>
+                            <span class="tag">German (A1)</span>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- TAB 2: SEPARATE DEDICATED INTERNSHIP SECTION -->
+            <!-- TAB 2: EXPERIENCE -->
             <div id="internship-tab" class="tab-content">
-                <div class="card mb-6">
+                <div class="card">
                     <div class="card-header">
                         <div>
-                            <span class="badge badge-emerald"><i class="fa-solid fa-building-user"></i> Venture & Startup Evaluation</span>
-                            <h2 class="card-title mt-2 editable" id="internship-title">Intern – Innovation & Entrepreneurship Development</h2>
-                            <div class="card-subtitle editable" id="internship-company"><i class="fa-solid fa-building"></i> RIIDL Somaiya School | Mumbai, India</div>
+                            <span class="badge badge-emerald"><i class="fa-solid fa-building-user"></i> Venture &amp; Startup Evaluation</span>
+                            <h2 class="card-title mt-2">Investment Research Intern</h2>
+                            <div class="card-subtitle"><i class="fa-solid fa-building"></i> RIIDL – Somaiya Vidyavihar &middot; Mumbai, India</div>
                         </div>
-                        <div class="date-badge editable" id="internship-dates"><i class="fa-regular fa-calendar"></i> May 2023 – June 2023</div>
+                        <div class="date-badge"><i class="fa-regular fa-calendar"></i> May – June 2023 (Grade 12 Summer)</div>
                     </div>
-                    <div class="card-body">
-                        <div class="internship-highlight-banner mb-4">
-                            <div class="ib-icon"><i class="fa-solid fa-rocket gradient-icon"></i></div>
-                            <div class="editable" id="internship-banner-text">
-                                <strong>Venture Capital & Startup Analytics Focus:</strong> Evaluated early-stage ventures across financials, unit economics, market size, and fundraising strategy.
+
+                    <div class="internship-highlight-banner mb-4">
+                        <div class="ib-icon"><i class="fa-solid fa-rocket gradient-icon"></i></div>
+                        <div>
+                            <strong>Early-Stage Investment Screening:</strong> Screened ventures across FinTech, HealthTech, EdTech, and SaaS on business models, unit economics, fundraising requirements, and viability.
+                        </div>
+                    </div>
+
+                    <h3 class="sub-heading mb-3"><i class="fa-solid fa-list-check gradient-icon"></i> Core Responsibilities &amp; Impact</h3>
+                    <ul class="bullet-list">
+                        <li>
+                            <strong>Startup Screening &amp; Unit Economics:</strong> Screened <strong>300+ early-stage startups</strong> across FinTech, HealthTech, EdTech, and SaaS, assessing business models, unit economics, financial projections, fundraising requirements, and viability.
+                        </li>
+                        <li>
+                            <strong>Market Sizing &amp; Competitor Benchmarking:</strong> Executed <strong>TAM/SAM market sizing, SWOT analyses, and competitor benchmarking</strong> on startups including <strong>GoldenCircle, BlueSemi, and NeoMotion</strong>, evaluating founder vision, strategy, and growth potential.
+                        </li>
+                        <li>
+                            <strong>Structured Deal Pipeline Database:</strong> Built and maintained an <strong>Airtable database</strong> to structure startup profiles and streamline ongoing investment evaluation.
+                        </li>
+                    </ul>
+
+                    <div class="tools-used-section mt-4">
+                        <span class="text-muted font-sm fw-600">Key Skills &amp; Tools:</span>
+                        <span class="badge badge-outline">Unit Economics</span>
+                        <span class="badge badge-outline">TAM/SAM Sizing</span>
+                        <span class="badge badge-outline">SWOT Analysis</span>
+                        <span class="badge badge-outline">Competitor Benchmarking</span>
+                        <span class="badge badge-outline">Airtable</span>
+                        <span class="badge badge-outline">Microsoft Excel</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: PROJECTS & INTERACTIVE DEMOS -->
+            <div id="projects-tab" class="tab-content">
+
+                <!-- Project 1: Stock Price Forecasting Application (Live App + Interactive Preview) -->
+                <div id="forecaster-section" class="card project-card">
+                    <div class="project-header">
+                        <div>
+                            <div class="badge-row">
+                                <span class="badge badge-emerald">Python &middot; Streamlit &middot; ARIMA</span>
+                                <span class="badge badge-outline">June 2026</span>
+                            </div>
+                            <h2 class="project-title mt-2">Stock Price Forecasting Application</h2>
+                            <p class="project-subtitle">Interactive equity time-series analytics with ARIMA modeling, seasonal decomposition &amp; global currency support</p>
+                        </div>
+                        <a href="https://stockforcaster-bdsgqyqrcgnzfqsym5yahzkushh.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Live Streamlit App
+                        </a>
+                    </div>
+                    <p class="text-body">
+                        Developed an interactive Streamlit web app in Python (powered by <code>yfinance</code>, <code>statsmodels</code> ARIMA, and Plotly) to analyse historical equity price data, visualise time-series movements, and generate price forecasts with automated native currency formatting across global tickers.
+                    </p>
+
+                    <!-- Interactive Forecaster Sandbox (Clearly Labeled as Simulated Preview) -->
+                    <div class="forecaster-demo">
+                        <div class="forecaster-demo-top">
+                            <span class="preview-pill"><i class="fa-solid fa-flask"></i> Simulated Interactive Preview (Illustrative Data)</span>
+                            <a href="https://stockforcaster-bdsgqyqrcgnzfqsym5yahzkushh.streamlit.app/" target="_blank" rel="noopener noreferrer" class="text-link">Run real tickers on Streamlit &#8599;</a>
+                        </div>
+
+                        <div class="forecaster-controls">
+                            <div class="control-group">
+                                <label for="stock-select"><i class="fa-solid fa-chart-line"></i> Sample Ticker:</label>
+                                <select id="stock-select" class="form-control" onchange="updateForecaster()">
+                                    <option value="RELIANCE">Reliance Industries (NSE)</option>
+                                    <option value="TCS">Tata Consultancy Services (NSE)</option>
+                                    <option value="HDFCBANK">HDFC Bank (NSE)</option>
+                                    <option value="NIFTY50">NIFTY 50 Index</option>
+                                </select>
+                            </div>
+                            <div class="control-group">
+                                <label for="horizon-select"><i class="fa-solid fa-clock"></i> Forecast Horizon:</label>
+                                <select id="horizon-select" class="form-control" onchange="updateForecaster()">
+                                    <option value="30">30 Days Forward</option>
+                                    <option value="90" selected>90 Days Forward</option>
+                                    <option value="180">180 Days Forward</option>
+                                </select>
                             </div>
                         </div>
 
-                        <h3 class="sub-heading mb-3"><i class="fa-solid fa-list-check gradient-icon"></i> Core Responsibilities & Impact</h3>
-                        <ul class="bullet-list editable" id="internship-bullets">
-                            <li>
-                                <strong>Startup Business & Financial Evaluation:</strong> Analyzed <strong>300+ early-stage startups</strong> across business metrics including revenue models, cost breakdowns, operational budgets, cash burn, and multi-year financial projections to determine viability and commercial growth potential.
-                            </li>
-                            <li>
-                                <strong>Market Sizing & Competitor Positioning:</strong> Conducted comprehensive target sector research, TAM/SAM/SOM market sizing, and competitor benchmark evaluations to determine startup market differentiation and sustainability.
-                            </li>
-                            <li>
-                                <strong>Fundraising Strategy & Cap Table Assessment:</strong> Reviewed early-stage pitch decks, capital requirements, and multi-round financial models to evaluate seed financing feasibility and runway projections.
-                            </li>
-                            <li>
-                                <strong>Airtable Touchpoint Database Architecture:</strong> Scouted ventures across tech & incubator ecosystems, structuring a centralized <strong>Airtable database</strong> tracking 300+ startup touchpoints, founder metrics, and investor engagement pipelines.
-                            </li>
-                            <li>
-                                <strong>Financial Data Analysis & Excel Modeling:</strong> Leveraged <strong>Microsoft Excel</strong> for financial normalization, comparative ratio benchmarking, and company-level quantitative analysis.
-                            </li>
-                        </ul>
+                        <div class="forecaster-stats" id="forecaster-stats">
+                            <div class="mini-stat">
+                                <span class="mini-stat-label">Latest Sample Price</span>
+                                <span class="mini-stat-value" id="stat-current">—</span>
+                            </div>
+                            <div class="mini-stat">
+                                <span class="mini-stat-label">Projected End Value</span>
+                                <span class="mini-stat-value" id="stat-projected">—</span>
+                            </div>
+                            <div class="mini-stat">
+                                <span class="mini-stat-label">Simulated Move</span>
+                                <span class="mini-stat-value" id="stat-change">—</span>
+                            </div>
+                        </div>
 
-                        <div class="tools-used-section mt-4">
-                            <span class="text-muted font-sm fw-600 mr-2">Key Skills & Tools Applied:</span>
-                            <span class="badge badge-outline">Startup Valuation</span>
-                            <span class="badge badge-outline">Financial Modeling</span>
-                            <span class="badge badge-outline">Airtable</span>
-                            <span class="badge badge-outline">Microsoft Excel</span>
-                            <span class="badge badge-outline">Competitor Analysis</span>
-                            <span class="badge badge-outline">Market Sizing (TAM/SAM)</span>
+                        <div class="canvas-container mt-4" style="height: 280px;">
+                            <canvas id="forecastChart"></canvas>
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- TAB 3: ACADEMIC FINANCE PROJECTS & INTERACTIVE DEMOS -->
-            <div id="projects-tab" class="tab-content">
-                
-                <!-- Project 1: Portfolio Risk ANOVA -->
-                <div class="card project-card mb-6">
+                <!-- Project 2: Portfolio Risk & Asset-Class Analysis (ANOVA) -->
+                <div class="card project-card">
                     <div class="project-header">
                         <div>
-                            <span class="badge badge-accent">Financial Econometrics & Statistics</span>
-                            <h2 class="project-title editable" id="proj1-title">1. Portfolio Risk & Asset-Class Optimization Analysis (ANOVA)</h2>
-                            <p class="project-subtitle editable" id="proj1-sub">10-Year Historical Study (2015–2024) across 30 Asset Classes</p>
+                            <div class="badge-row">
+                                <span class="badge badge-accent">ANOVA &middot; Statistical Research</span>
+                                <span class="badge badge-outline">June 2026</span>
+                            </div>
+                            <h2 class="project-title mt-2">Portfolio Risk &amp; Asset-Class Analysis</h2>
+                            <p class="project-subtitle">10-Year Historical Return Study (2015–2024) across 30 Asset Classes</p>
                         </div>
                     </div>
-                    <div class="card-body grid-2 gap-6">
+                    <div class="grid-2 gap-6">
                         <div>
-                            <ul class="bullet-list editable" id="proj1-bullets">
+                            <ul class="bullet-list">
                                 <li>
-                                    <strong>10-Year Historical Analysis:</strong> Evaluated historical return metrics for <strong>30 diverse asset classes</strong> categorized under Low, Medium, and High risk portfolios across a decade of market cycles.
+                                    <strong>10-Year Historical Evaluation:</strong> Evaluated returns from 2015–2024 across <strong>30 asset classes</strong> grouped into low-, medium-, and high-risk categories.
                                 </li>
                                 <li>
-                                    <strong>ANOVA & Variance Testing:</strong> Implemented Analysis of Variance (ANOVA) and descriptive statistical models to test for statistically significant performance divergence among risk groups.
+                                    <strong>One-Way ANOVA Results:</strong> Found significant return divergence in low-risk assets (<strong>F = 17.55, p &lt; 0.05</strong>), compared to medium-risk at <strong>F = 1.17</strong> and high-risk at <strong>F = 0.46</strong>.
                                 </li>
                                 <li>
-                                    <strong>Top Performing Asset Categories:</strong> Identified key category leaders:
+                                    <strong>Category Leaders:</strong>
                                     <ul class="sub-bullet-list">
-                                        <li><strong>Low Risk:</strong> Corporate Bonds (Average Return: 8.28%)</li>
-                                        <li><strong>Medium Risk:</strong> ELSS Funds (Average Return: 14.96%)</li>
-                                        <li><strong>High Risk:</strong> Technology Sector Funds (Average Return: 20.83%)</li>
+                                        <li><strong>Low Risk:</strong> Corporate Bonds (8.28% avg)</li>
+                                        <li><strong>Medium Risk:</strong> ELSS Funds (14.96% avg)</li>
+                                        <li><strong>High Risk:</strong> Technology Funds (20.83% avg)</li>
                                     </ul>
-                                </li>
-                                <li>
-                                    <strong>Statistical Significance Finding:</strong> Discovered a highly statistically significant variation within Low-Risk assets (<strong>F = 17.55, p &lt; 0.001</strong>), whereas Medium and High-Risk groups demonstrated homogenous return variance (p = 0.323 and p = 0.898).
                                 </li>
                             </ul>
                         </div>
 
-                        <!-- Interactive Chart Widget for ANOVA -->
                         <div class="chart-box">
                             <div class="chart-header">
-                                <h3><i class="fa-solid fa-chart-bar"></i> Asset Class Risk vs. Return Distribution (ANOVA)</h3>
+                                <h3><i class="fa-solid fa-chart-bar"></i> Top Category Avg Returns by Risk Tier</h3>
                             </div>
                             <div class="canvas-container">
                                 <canvas id="anovaChart"></canvas>
@@ -243,135 +341,112 @@
                     </div>
                 </div>
 
-                <!-- Project 2: Stock Price Forecaster Simulator -->
-                <div class="card project-card mb-6">
-                    <div class="project-header">
-                        <div>
-                            <span class="badge badge-emerald">Python & Streamlit Web App</span>
-                            <h2 class="project-title editable" id="proj2-title">2. Quantitative Stock Price Forecasting Application</h2>
-                            <p class="project-subtitle editable" id="proj2-sub">Built with Python, Streamlit & Time Series Analytics</p>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        <p class="text-body editable" id="proj2-desc">
-                            Developed an interactive web application that retrieves historical market price data and generates quantitative forward forecasts with visual trendlines and dynamic stock selector controls.
-                        </p>
-                        
-                        <!-- Interactive Forecaster Sandbox -->
-                        <div class="forecaster-demo">
-                            <div class="forecaster-controls">
-                                <div class="control-group">
-                                    <label for="stock-select"><i class="fa-solid fa-chart-line"></i> Select Asset / Ticker:</label>
-                                    <select id="stock-select" class="form-control" onchange="updateForecaster()">
-                                        <option value="RELIANCE">Reliance Industries (NSE)</option>
-                                        <option value="TCS">Tata Consultancy Services (NSE)</option>
-                                        <option value="HDFCBANK">HDFC Bank (NSE)</option>
-                                        <option value="NIFTY50">NIFTY 50 Index</option>
-                                    </select>
-                                </div>
-                                <div class="control-group">
-                                    <label for="horizon-select"><i class="fa-solid fa-clock"></i> Forecast Horizon:</label>
-                                    <select id="horizon-select" class="form-control" onchange="updateForecaster()">
-                                        <option value="30">30 Days Forward</option>
-                                        <option value="90">90 Days Forward</option>
-                                        <option value="180">180 Days Forward</option>
-                                    </select>
-                                </div>
-                            </div>
-                            <div class="canvas-container mt-4" style="height: 280px;">
-                                <canvas id="forecastChart"></canvas>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3: Tableau Sales Dashboards -->
+                <!-- Project 3: Financial Forecasting & Statistical Analysis Application (Excel) -->
                 <div class="card project-card">
                     <div class="project-header">
                         <div>
-                            <span class="badge badge-purple">Tableau Data Visualization</span>
-                            <h2 class="project-title editable" id="proj3-title">3. Nike & Adidas Enterprise Sales Analytics Dashboards</h2>
-                            <p class="project-subtitle editable" id="proj3-sub">Interactive Commercial Analytics & Segment Breakdown</p>
+                            <div class="badge-row">
+                                <span class="badge badge-gold">Advanced Excel</span>
+                                <span class="badge badge-outline">Financial Tool</span>
+                            </div>
+                            <h2 class="project-title mt-2">Financial Forecasting &amp; Statistical Analysis Application</h2>
+                            <p class="project-subtitle">Excel-based analytical workbook supporting dataset uploads, forecasting &amp; statistical evaluation</p>
                         </div>
                     </div>
-                    <div class="card-body grid-2 gap-6">
+                    <ul class="bullet-list">
+                        <li>
+                            Built an <strong>Excel-based analytical tool</strong> supporting dataset uploads, automated financial forecasting, and statistical evaluation for numerical and financial datasets.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Project 4: U.S. Retail Sales Performance Dashboards (Tableau) -->
+                <div class="card project-card">
+                    <div class="project-header">
+                        <div>
+                            <div class="badge-row">
+                                <span class="badge badge-purple">Tableau &middot; Data Visualisation</span>
+                                <span class="badge badge-outline">Dec 2025 – June 2026</span>
+                            </div>
+                            <h2 class="project-title mt-2">U.S. Retail Sales Performance Dashboards</h2>
+                            <p class="project-subtitle">2020–2021 Kaggle datasets &middot; 9,360 Nike transactions &middot; Full marks awarded on Nike USA</p>
+                        </div>
+                    </div>
+                    <div class="grid-2 gap-6">
                         <div class="dashboard-preview-card">
                             <div class="dash-icon"><i class="fa-solid fa-shoe-prints"></i></div>
-                            <h3 class="editable" id="nike-title">Nike Sales Performance Dashboard</h3>
-                            <p class="editable" id="nike-desc">Transformed multi-year apparel & footwear transaction datasets into dynamic Tableau visual analytics. Designed drill-down filters for product category profitability and regional sales velocity.</p>
-                            <span class="badge badge-outline"><i class="fa-solid fa-chart-pie"></i> Visual KPI Metrics</span>
+                            <h3>Nike USA Sales Dashboard</h3>
+                            <p>Interactive Tableau dashboard analysing <strong>9,360 transactions</strong> across regions, retailers, and product lines. Awarded <strong>full marks</strong>.</p>
+                            <div class="card-footer-row">
+                                <span class="badge badge-outline">Tableau Public</span>
+                                <a href="https://public.tableau.com/app/profile/kushh.kothari/viz/NIKESALESDASHBOARD_17816116776260/Dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                    View Live &#8599;
+                                </a>
+                            </div>
                         </div>
                         <div class="dashboard-preview-card">
                             <div class="dash-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
-                            <h3 class="editable" id="adidas-title">Adidas Sales Performance Dashboard</h3>
-                            <p class="editable" id="adidas-desc">Built comprehensive sales dimension dashboards analyzing product line revenue across retailer channels, margin percentages, and geographic performance trends.</p>
-                            <span class="badge badge-outline"><i class="fa-solid fa-filter"></i> Interactive Filtering</span>
+                            <h3>Adidas Sales Dashboard</h3>
+                            <p>Built interactive visual analytics tracking regional, retailer, and product-level sales trends across 2020–2021 U.S. retail datasets.</p>
+                            <div class="card-footer-row">
+                                <span class="badge badge-outline">Tableau Public</span>
+                                <a href="https://public.tableau.com/app/profile/kushh.kothari/viz/TABLEAUAssignmentlatest/AdidasSalesDashboard" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                    View Live &#8599;
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- TAB 4: SKILLS & TECHNICAL PROFICIENCY -->
+            <!-- TAB 4: SKILLS & CERTIFICATIONS -->
             <div id="skills-tab" class="tab-content">
                 <div class="grid-3 gap-6">
                     <div class="card">
-                        <div class="card-body">
-                            <div class="skill-category-icon"><i class="fa-solid fa-code"></i></div>
-                            <h3 class="sub-heading">Programming & Dev</h3>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill1-name">Python</span> <span class="editable" id="skill1-exp">1 Year</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill2-name">Streamlit</span> <span class="editable" id="skill2-exp">3 Years</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill3-name">Java</span> <span class="editable" id="skill3-exp">1 Year</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 75%;"></div></div>
-                            </div>
+                        <div class="skill-category-icon"><i class="fa-solid fa-chart-column"></i></div>
+                        <h3 class="sub-heading">Finance &amp; Research</h3>
+                        <div class="chip-grid">
+                            <span class="tag">Financial Statement Analysis</span>
+                            <span class="tag">Fundamental Research</span>
+                            <span class="tag">Financial Modelling</span>
+                            <span class="tag">Valuation</span>
+                            <span class="tag">Unit Economics</span>
+                            <span class="tag">TAM/SAM Market Sizing</span>
+                            <span class="tag">SWOT &amp; Competitor Benchmarking</span>
+                            <span class="tag">Financial Forecasting</span>
                         </div>
                     </div>
 
                     <div class="card">
-                        <div class="card-body">
-                            <div class="skill-category-icon"><i class="fa-solid fa-calculator"></i></div>
-                            <h3 class="sub-heading">Financial & Analytics</h3>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill4-name">Financial Analysis & Modeling</span> <span class="editable" id="skill4-exp">2 Years</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill5-name">Time Series Analysis</span> <span class="editable" id="skill5-exp">2 Years</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill6-name">Data Visualization</span> <span class="editable" id="skill6-exp">3 Years</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill7-name">ANOVA & Risk Modeling</span> <span class="editable" id="skill7-exp">Academic</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
-                            </div>
+                        <div class="skill-category-icon"><i class="fa-solid fa-toolbox"></i></div>
+                        <h3 class="sub-heading">Analytics &amp; Tools</h3>
+                        <div class="chip-grid">
+                            <span class="tag">Advanced Microsoft Excel</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Tableau</span>
+                            <span class="tag">Streamlit</span>
+                            <span class="tag">Airtable</span>
+                            <span class="tag">Statistical Analysis (ANOVA)</span>
+                            <span class="tag">Time-Series Analysis</span>
+                            <span class="tag">Data Visualisation</span>
                         </div>
                     </div>
 
                     <div class="card">
-                        <div class="card-body">
-                            <div class="skill-category-icon"><i class="fa-solid fa-toolbox"></i></div>
-                            <h3 class="sub-heading">Software & Tools</h3>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill8-name">Microsoft Excel</span> <span class="editable" id="skill8-exp">3 Years</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill9-name">Tableau</span> <span class="editable" id="skill9-exp">2 Years</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
-                            </div>
-                            <div class="skill-item">
-                                <div class="skill-info"><span class="editable" id="skill10-name">Airtable & Databases</span> <span class="editable" id="skill10-exp">2 Years</span></div>
-                                <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
-                            </div>
+                        <div class="skill-category-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <h3 class="sub-heading">Certifications &amp; Languages</h3>
+                        <ul class="bullet-list compact-bullets">
+                            <li><strong>Advanced Excel</strong> &mdash; Udemy</li>
+                            <li><strong>Python Programming</strong> &mdash; Coursera</li>
+                            <li><strong>Tableau</strong> &mdash; College Curriculum</li>
+                        </ul>
+                        <h4 class="mini-heading mt-4">Languages</h4>
+                        <div class="chip-grid">
+                            <span class="tag">English</span>
+                            <span class="tag">Hindi</span>
+                            <span class="tag">Gujarati</span>
+                            <span class="tag">Marwari</span>
+                            <span class="tag">German (A1)</span>
                         </div>
                     </div>
                 </div>
@@ -382,46 +457,66 @@
                 <div class="grid-2 gap-6">
                     <div class="card">
                         <div class="card-header">
-                            <h2 class="card-title"><i class="fa-solid fa-hand-holding-heart gradient-icon"></i> Community Leadership</h2>
+                            <div>
+                                <h2 class="card-title"><i class="fa-solid fa-hand-holding-heart gradient-icon"></i> Leadership &amp; Community</h2>
+                                <div class="card-subtitle">Leo Club of Govandi Glory (District 3231 A2 Mumbai)</div>
+                            </div>
+                            <div class="date-badge">Sept 2024 – Present</div>
                         </div>
-                        <div class="card-body">
-                            <div class="timeline-item mb-4">
-                                <div class="timeline-title" id="lead1-title"><a href="https://give.do/fundraisers/kushh-kothari" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">Give.do Fundraiser Organizer & Campaigner (2026)</a></div>
-                                <p class="timeline-desc editable" id="lead1-desc">Spearheaded and promoted a community outreach campaign supporting social initiatives to uplift underprivileged communities.</p>
+                        <div class="timeline-item mb-4">
+                            <div class="timeline-title">OSW Chairperson (2026–27)</div>
+                            <ul class="bullet-list compact-bullets mt-2">
+                                <li>Led <strong>50+ community-service activities</strong> (vs. 30 planned) across multiple locations, managing teams of <strong>5–6 volunteers</strong> and partnering with the <strong>Lions Club of Bombay Govandi</strong>.</li>
+                                <li>Raised <strong>&#8377;30,000</strong> and served <strong>5,600 beneficiaries</strong> across medical camps, blood donation drives, and food distribution initiatives.</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-title">
+                                <a href="https://give.do/fundraisers/kushh-kothari" target="_blank" rel="noopener noreferrer" class="text-link">Give.do Fundraiser Campaign &#8599;</a>
                             </div>
-                            <div class="timeline-item">
-                                <div class="timeline-title editable" id="lead2-title">Leo Club of Chembur Icon — Lions International (2024–2025)</div>
-                                <p class="timeline-desc editable" id="lead2-desc">Active Member organizing food & clothing distribution drives, blood donation initiatives, event management, and social awareness programs.</p>
-                            </div>
+                            <p class="timeline-desc">Active online fundraising campaign inviting community support for social impact initiatives.</p>
                         </div>
                     </div>
 
                     <div class="card">
                         <div class="card-header">
-                            <h2 class="card-title"><i class="fa-solid fa-award gradient-icon"></i> Extracurricular Achievements</h2>
+                            <h2 class="card-title"><i class="fa-solid fa-award gradient-icon"></i> Sports &amp; Recognition</h2>
                         </div>
-                        <div class="card-body">
-                            <div class="awards-grid">
-                                <div class="award-pill editable" id="award-dance"><i class="fa-solid fa-person-dancing"></i> <strong>Dance:</strong> 14 Competitive Awards</div>
-                                <div class="award-pill editable" id="award-football"><i class="fa-solid fa-futbol"></i> <strong>Football:</strong> 7 Tournaments | 2 Championships</div>
-                                <div class="award-pill editable" id="award-basketball"><i class="fa-solid fa-basketball"></i> <strong>Basketball:</strong> 3 Tournaments | 1 3rd Place</div>
-                                <div class="award-pill editable" id="award-badminton"><i class="fa-solid fa-shuttlecock"></i> <strong>Badminton:</strong> 2 Tournaments | 1 Win, 1 3rd</div>
-                            </div>
+                        <div class="awards-grid">
+                            <div class="award-pill"><i class="fa-solid fa-futbol"></i> <strong>Football:</strong> MDFA Division 1 &middot; 7 Tournaments, 2 Championships</div>
+                            <div class="award-pill"><i class="fa-solid fa-basketball"></i> <strong>Basketball:</strong> DSO / Inter-University &middot; 3 Tournaments, 1 3rd Place</div>
+                            <div class="award-pill"><i class="fa-solid fa-music"></i> <strong>Dance:</strong> 14 Competitive Awards</div>
+                            <div class="award-pill"><i class="fa-solid fa-table-tennis-paddle-ball"></i> <strong>Badminton:</strong> 2 Tournaments, 1 Win &amp; 1 3rd Place</div>
+                        </div>
 
-                            <h4 class="mt-4 mb-2 fw-600">Personal Passions & Athletic Interests:</h4>
-                            <div class="interests-tags editable" id="interests-list">
-                                <span class="tag">Gym & Fitness</span>
-                                <span class="tag">Athletics</span>
-                                <span class="tag">Football</span>
-                                <span class="tag">Basketball</span>
-                                <span class="tag">Badminton</span>
-                                <span class="tag">Swimming</span>
-                                <span class="tag">Dance</span>
-                            </div>
+                        <h4 class="mini-heading mt-4">Athletic &amp; Personal Interests</h4>
+                        <div class="interests-tags">
+                            <span class="tag">Football</span>
+                            <span class="tag">Basketball</span>
+                            <span class="tag">Athletics</span>
+                            <span class="tag">Badminton</span>
+                            <span class="tag">Gym &amp; Fitness</span>
+                            <span class="tag">Swimming</span>
+                            <span class="tag">Dance</span>
                         </div>
                     </div>
                 </div>
             </div>
+
+            <!-- Clean Footer -->
+            <footer class="site-footer no-print">
+                <div class="footer-inner">
+                    <div>
+                        <strong>Kushh Kothari</strong> &middot; Mumbai, India
+                    </div>
+                    <div class="footer-links">
+                        <a href="mailto:k4kushh12@gmail.com">k4kushh12@gmail.com</a>
+                        <a href="https://www.linkedin.com/in/kushh-kothari-15a975244/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://stockforcaster-bdsgqyqrcgnzfqsym5yahzkushh.streamlit.app/" target="_blank" rel="noopener noreferrer">Stock Forecaster</a>
+                        <a href="https://give.do/fundraisers/kushh-kothari" target="_blank" rel="noopener noreferrer">Give.do Fundraiser</a>
+                    </div>
+                </div>
+            </footer>
 
         </div>
 
@@ -430,22 +525,23 @@
             <div class="cv-page">
                 <!-- Header -->
                 <header class="cv-header">
-                    <h1 class="cv-name editable" id="cv-name-text">KUSHH KOTHARI</h1>
-                    <div class="cv-contact" id="cv-contact-text">
-                        Mumbai, India &nbsp;|&nbsp; 
-                        <a href="https://www.linkedin.com/in/kushh-kothari" target="_blank" rel="noopener noreferrer">linkedin.com/in/kushh-kothari</a> &nbsp;|&nbsp; 
-                        <a href="mailto:k4kushh12@gmail.com">k4kushh12@gmail.com</a> &nbsp;|&nbsp; 
-                        <a href="https://give.do/fundraisers/kushh-kothari" target="_blank" rel="noopener noreferrer">Give.do Fundraiser</a>
+                    <h1 class="cv-name">KUSHH KOTHARI</h1>
+                    <div class="cv-contact">
+                        Mumbai, Maharashtra, India
+                        <span class="cv-sep">|</span>
+                        +91 93261 42282
+                        <span class="cv-sep">|</span>
+                        <a href="mailto:k4kushh12@gmail.com">k4kushh12@gmail.com</a>
+                        <span class="cv-sep">|</span>
+                        <a href="https://linkedin.com/in/kushh-kothari-15a975244/" target="_blank" rel="noopener noreferrer">linkedin.com/in/kushh-kothari-15a975244</a>
                     </div>
                 </header>
 
-                <hr class="cv-divider">
-
                 <!-- Summary -->
                 <section class="cv-section">
-                    <h2 class="cv-section-title">PROFESSIONAL SUMMARY</h2>
-                    <p class="cv-text editable" id="cv-summary-text">
-                        Finance-focused B.Com undergraduate specializing in Banking and Financial Analytics at BSE Institute, with a 9.0/10 GPA in Semester 4 and hands-on experience applying financial and quantitative analysis to real-world business data. Analyzed 300+ startups across revenue, costs, budgets, market opportunities, competitor positioning, fundraising and financial projections, while developing academic projects in portfolio risk analysis and statistical evaluation of asset classes. Built a Python and Streamlit stock forecasting application and developed Tableau dashboards, combining financial analysis with data-driven visualization and technology. Seeking a Master’s in Finance to deepen expertise in financial analysis, risk management and FinTech, with the long-term goal of pursuing analytical roles in financial institutions, FinTech companies or investment and risk functions.
+                    <h2 class="cv-section-title">SUMMARY</h2>
+                    <p class="cv-text">
+                        Final-year B.Com student in Banking &amp; Financial Analytics (CGPA 9.00/10) with hands-on experience in startup investment screening, unit-economics evaluation, financial modelling, and statistical research. Proficient in Advanced Excel, Python, and Tableau. Targeting internships in Financial Analysis, Equity Research, and Investment/VC.
                     </p>
                 </section>
 
@@ -454,115 +550,125 @@
                     <h2 class="cv-section-title">EDUCATION</h2>
                     <div class="cv-entry">
                         <div class="cv-entry-header">
-                            <span class="cv-entry-bold editable" id="cv-edu-degree">B.Com in Banking and Financial Analytics</span>
-                            <span class="cv-entry-date editable" id="cv-edu-date">2024 – 2027</span>
+                            <span class="cv-entry-bold">FinX Institute <span class="cv-meta-inline">(formerly BSE Institute) &middot; Affiliated with Homi Bhabha State University (HBSU)</span></span>
+                            <span class="cv-entry-date">Mumbai, India</span>
                         </div>
-                        <div class="cv-entry-sub editable" id="cv-edu-school">BSE Institute Ltd | Mumbai, India</div>
-                        <div class="cv-entry-detail editable" id="cv-edu-gpa">Semester 4 Cumulative GPA: <strong>9.0 / 10.0</strong></div>
+                        <div class="cv-entry-header cv-entry-sub">
+                            <span>Bachelor of Commerce (B.Com), Banking &amp; Financial Analytics</span>
+                            <span style="font-style: normal;">July 2024 &ndash; March 2027</span>
+                        </div>
+                        <div class="cv-entry-detail">
+                            <strong>Academic Standing:</strong> CGPA 9.00/10 (through Semester IV) &nbsp;&middot;&nbsp;
+                            <strong>Certifications &amp; Training:</strong> Advanced Excel (Udemy), Python Programming (Coursera), Tableau (College Curriculum)
+                        </div>
                     </div>
                 </section>
 
-                <!-- SEPARATE DEDICATED INTERNSHIP SECTION IN CV -->
+                <!-- Experience -->
                 <section class="cv-section">
-                    <h2 class="cv-section-title">INTERNSHIP EXPERIENCE</h2>
+                    <h2 class="cv-section-title">EXPERIENCE</h2>
                     <div class="cv-entry">
                         <div class="cv-entry-header">
-                            <span class="cv-entry-bold editable" id="cv-intern-company">RIIDL Somaiya School</span>
-                            <span class="cv-entry-date editable" id="cv-intern-date">May 2023 – June 2023</span>
+                            <span class="cv-entry-bold">RIIDL &ndash; Somaiya Vidyavihar</span>
+                            <span class="cv-entry-date">Mumbai, India</span>
                         </div>
-                        <div class="cv-entry-sub editable" id="cv-intern-role">Intern – Innovation & Entrepreneurship Development | Mumbai, India</div>
-                        <ul class="cv-bullets editable" id="cv-intern-bullets">
-                            <li>Analyzed 300+ startups across business and financial metrics, including revenue, costs, budgets and financial projections, to assess business viability and growth potential.</li>
-                            <li>Conducted market research, market sizing and competitor analysis to evaluate startup positioning, market opportunities and commercial potential.</li>
-                            <li>Reviewed fundraising strategies and financial projections to assess early-stage financing requirements and business sustainability.</li>
-                            <li>Scouted startups from multiple sources and created a structured database of startup touchpoints using Airtable.</li>
-                            <li>Used Excel to organize and maintain company-level business and financial data for comparative analysis.</li>
+                        <div class="cv-entry-header cv-entry-sub">
+                            <span>Investment Research Intern</span>
+                            <span style="font-style: normal;">May &ndash; June 2023 (Grade 12 Summer)</span>
+                        </div>
+                        <ul class="cv-bullets">
+                            <li>Screened <strong>300+ early-stage startups</strong> across FinTech, HealthTech, EdTech, and SaaS, assessing business models, unit economics, financial projections, fundraising requirements, and viability.</li>
+                            <li>Executed <strong>TAM/SAM market sizing, SWOT analyses, and competitor benchmarking</strong> on startups including GoldenCircle, BlueSemi, and NeoMotion, evaluating founder vision, strategy, and growth potential.</li>
+                            <li>Built and maintained an <strong>Airtable database</strong> to structure startup profiles and streamline ongoing investment evaluation.</li>
                         </ul>
                     </div>
                 </section>
 
                 <!-- Projects -->
                 <section class="cv-section">
-                    <h2 class="cv-section-title">ACADEMIC FINANCE PROJECTS</h2>
-                    
-                    <!-- Project 1 -->
+                    <h2 class="cv-section-title">PROJECTS &amp; FINANCIAL RESEARCH</h2>
+
                     <div class="cv-entry">
                         <div class="cv-entry-header">
-                            <span class="cv-entry-bold editable" id="cv-proj1-title">1. Portfolio Risk & Asset-Class Optimization Analysis | ANOVA</span>
-                            <span class="cv-entry-date editable" id="cv-proj1-date">2015 – 2024</span>
+                            <span class="cv-entry-bold">Portfolio Risk &amp; Asset-Class Analysis <span class="cv-tag">&middot; ANOVA, Statistical Research</span></span>
+                            <span class="cv-entry-date">June 2026</span>
                         </div>
-                        <ul class="cv-bullets editable" id="cv-proj1-bullets">
-                            <li>Analyzed 30 asset classes across low-, medium-, and high-risk portfolios using 10 years of historical return data to evaluate differences in asset-class performance.</li>
-                            <li>Applied ANOVA, variance analysis and descriptive statistics to compare return distributions across 3 risk profiles and identify statistically significant differences in performance.</li>
-                            <li>Identified Corporate Bonds (8.28 average), ELSS (14.96) and Technology Funds (20.83) as the highest-average-return categories within the low-, medium- and high-risk groups, respectively.</li>
-                            <li>Found statistically significant variation among low-risk asset classes (F = 17.55, p &lt; 0.001), while medium- and high-risk groups showed no statistically significant differences (p = 0.323 and 0.898, respectively).</li>
+                        <ul class="cv-bullets">
+                            <li>Evaluated 10 years of historical returns (2015&ndash;2024) across <strong>30 asset classes</strong> grouped into low-, medium-, and high-risk categories.</li>
+                            <li>Applied one-way ANOVA across risk tiers: significant divergence in low-risk (<strong>F = 17.55, p &lt; 0.05</strong>), with medium-risk at <strong>F = 1.17</strong> and high-risk at <strong>F = 0.46</strong>; top performers included Corporate Bonds, ELSS, and Technology Funds.</li>
                         </ul>
                     </div>
 
-                    <!-- Project 2 -->
                     <div class="cv-entry">
                         <div class="cv-entry-header">
-                            <span class="cv-entry-bold editable" id="cv-proj2-title">2. Sales Performance Analytics Dashboards | Tableau</span>
-                            <span class="cv-entry-date editable" id="cv-proj2-date">Academic Project</span>
+                            <span class="cv-entry-bold">Financial Forecasting &amp; Statistical Analysis Application <span class="cv-tag">&middot; Advanced Excel</span></span>
                         </div>
-                        <ul class="cv-bullets editable" id="cv-proj2-bullets">
-                            <li><strong>Nike Product Performance Dashboard:</strong> Developed an interactive Tableau dashboard to visualize and analyze Nike sales performance. Applied data visualization techniques to transform raw transaction data into strategic business insights.</li>
-                            <li><strong>Adidas Sales Performance Dashboard:</strong> Created an interactive Tableau dashboard evaluating sales patterns across product categories, geographic segments, and business metrics.</li>
+                        <ul class="cv-bullets">
+                            <li>Built an Excel-based analytical tool supporting dataset uploads, financial forecasting, and statistical evaluation for numerical and financial datasets.</li>
                         </ul>
                     </div>
 
-                    <!-- Project 3 -->
                     <div class="cv-entry">
                         <div class="cv-entry-header">
-                            <span class="cv-entry-bold editable" id="cv-proj3-title">3. Stock Price Forecasting Application | Python, Streamlit</span>
-                            <span class="cv-entry-date editable" id="cv-proj3-date">Live Application</span>
+                            <span class="cv-entry-bold">Stock Price Forecasting Application <span class="cv-tag">&middot; Python, Streamlit</span></span>
+                            <span class="cv-entry-date">June 2026 &middot; <a href="https://stockforcaster-bdsgqyqrcgnzfqsym5yahzkushh.streamlit.app/" target="_blank" rel="noopener noreferrer" class="cv-link">Live App &#8599;</a></span>
                         </div>
-                        <ul class="cv-bullets editable" id="cv-proj3-bullets">
-                            <li>Developed an interactive stock price forecasting application using Python and Streamlit to analyze historical market data and generate forward-looking price estimates.</li>
-                            <li>Built a user-facing interface enabling stock selection and visualization of historical price trends alongside forecast output curves.</li>
+                        <ul class="cv-bullets">
+                            <li>Developed an interactive Streamlit web app in Python to analyse historical equity price data, visualise time-series movements, and generate price forecasts.</li>
+                        </ul>
+                    </div>
+
+                    <div class="cv-entry">
+                        <div class="cv-entry-header">
+                            <span class="cv-entry-bold">U.S. Retail Sales Performance Dashboards <span class="cv-tag">&middot; Tableau</span></span>
+                            <span class="cv-entry-date">Dec 2025 &ndash; June 2026 &middot; <a href="https://public.tableau.com/app/profile/kushh.kothari/viz/TABLEAUAssignmentlatest/AdidasSalesDashboard" target="_blank" rel="noopener noreferrer" class="cv-link">Adidas &#8599;</a> &middot; <a href="https://public.tableau.com/app/profile/kushh.kothari/viz/NIKESALESDASHBOARD_17816116776260/Dashboard" target="_blank" rel="noopener noreferrer" class="cv-link">Nike USA &#8599;</a></span>
+                        </div>
+                        <ul class="cv-bullets">
+                            <li>Built interactive Tableau dashboards (2020&ndash;2021 Kaggle datasets; <strong>9,360 Nike transactions</strong>) tracking regional, retailer, and product-level sales trends; awarded full marks on the Nike USA dashboard.</li>
                         </ul>
                     </div>
                 </section>
 
-                <!-- Technical Skills -->
+                <!-- Leadership -->
                 <section class="cv-section">
-                    <h2 class="cv-section-title">TECHNICAL SKILLS</h2>
-                    <div class="cv-text editable" id="cv-skills-text">
-                        <strong>Programming & Development:</strong> Python (1 yr), Streamlit (3 yrs), Java (1 yr)<br>
-                        <strong>Financial & Analytical:</strong> Financial Analysis (2 yrs), Time Series Analysis (2 yrs), Data Visualization (3 yrs), ANOVA Risk Modeling<br>
-                        <strong>Software & Tools:</strong> Microsoft Excel (3 yrs), Tableau (2 yrs), Airtable
-                    </div>
-                </section>
-
-                <!-- Community Involvement -->
-                <section class="cv-section">
-                    <h2 class="cv-section-title">LEADERSHIP & COMMUNITY INVOLVEMENT</h2>
+                    <h2 class="cv-section-title">LEADERSHIP &amp; ACHIEVEMENTS</h2>
                     <div class="cv-entry">
                         <div class="cv-entry-header">
-                            <span class="cv-entry-bold" id="cv-lead1-title"><a href="https://give.do/fundraisers/kushh-kothari" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">Fundraiser Organizer & Campaigner — Give.do</a></span>
-                            <span class="cv-entry-date editable" id="cv-lead1-date">2026</span>
+                            <span class="cv-entry-bold">Leo Club of Govandi Glory <span class="cv-meta-inline">(District 3231 A2 Mumbai)</span></span>
+                            <span class="cv-entry-date">Sept 2024 &ndash; Present</span>
                         </div>
-                        <p class="cv-text-sm editable" id="cv-lead1-desc">Organized and promoted fundraising initiatives aimed at empowering underprivileged communities.</p>
-                    </div>
-                    <div class="cv-entry">
-                        <div class="cv-entry-header">
-                            <span class="cv-entry-bold editable" id="cv-lead2-title">Leo Club of Chembur Icon — Lions International</span>
-                            <span class="cv-entry-date editable" id="cv-lead2-date">2024 – 2025</span>
+                        <div class="cv-entry-header cv-entry-sub">
+                            <span>OSW Chairperson (2026&ndash;27)</span>
+                            <span style="font-style: normal;">Mumbai, India</span>
                         </div>
-                        <p class="cv-text-sm editable" id="cv-lead2-desc">Food & clothing distribution drives • Blood-donation drives • Event organization • Social awareness campaigns</p>
+                        <ul class="cv-bullets">
+                            <li>Led <strong>50+ community-service activities</strong> (vs. 30 planned) across multiple locations, managing teams of 5&ndash;6 volunteers and partnering with the Lions Club of Bombay Govandi.</li>
+                            <li>Raised <strong>&#8377;30,000</strong> and served <strong>5,600 beneficiaries</strong> across medical camps, blood donation drives, and food distribution initiatives (<a href="https://give.do/fundraisers/kushh-kothari" target="_blank" rel="noopener noreferrer" class="cv-link">Give.do Fundraiser</a>).</li>
+                        </ul>
                     </div>
+                    <p class="cv-text" style="margin-top: 0.45rem;">
+                        <strong>Sports &amp; Recognition:</strong> Competed in <strong>MDFA Division 1</strong> football and <strong>DSO / inter-university</strong> basketball; recognised in collegiate athletics and dance competitions.
+                    </p>
                 </section>
 
-                <!-- Extracurricular & Languages -->
-                <section class="cv-section">
-                    <h2 class="cv-section-title">EXTRACURRICULAR ACHIEVEMENTS & LANGUAGES</h2>
-                    <div class="cv-text editable" id="cv-extra-text">
-                        <strong>Extracurricular Awards:</strong> Dance (14 Awards) • Football (7 Tournaments, 2 Championships) • Basketball (3 Tournaments, 1 3rd-Place Finish) • Badminton (2 Tournaments, 1 Win, 1 3rd-Place Finish)<br>
-                        <strong>Languages Spoken:</strong> English (Fluent), Hindi (Fluent), Gujarati (Fluent), Marwadi (Fluent), German (CEFR level)<br>
-                        <strong>Interests:</strong> Gym, Athletics, Football, Basketball, Badminton, Swimming, Dance.
-                    </div>
+                <!-- Skills & Languages -->
+                <section class="cv-section" style="margin-bottom: 0;">
+                    <h2 class="cv-section-title">SKILLS &amp; LANGUAGES</h2>
+                    <table class="cv-skills-table">
+                        <tr>
+                            <td class="cv-skill-label">Finance &amp; Research</td>
+                            <td>Financial Statement Analysis, Fundamental Research, Financial Modelling, Valuation, Unit Economics, TAM/SAM Market Sizing, SWOT &amp; Competitor Benchmarking, Financial Forecasting</td>
+                        </tr>
+                        <tr>
+                            <td class="cv-skill-label">Analytics &amp; Tools</td>
+                            <td>Advanced Microsoft Excel, Python, Tableau, Streamlit, Airtable, Statistical Analysis (ANOVA, Time-Series Analysis), Data Visualisation</td>
+                        </tr>
+                        <tr>
+                            <td class="cv-skill-label">Languages</td>
+                            <td>English, Hindi, Gujarati, Marwari, German (A1)</td>
+                        </tr>
+                    </table>
                 </section>
-
             </div>
         </div>
 
